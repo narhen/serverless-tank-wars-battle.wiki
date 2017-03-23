@@ -31,11 +31,30 @@ Example:
     >>
 ```    
 
-## 5. Create a lambda function
+## 5. Log in to the AWS Console
+* Log in to the AWS Console at `https://<account-id>.signin.aws.amazon.com/console`
+* The account-id and credentials will be handed to you at the workshop.
+
+## 6. Create a lambda function
+1. Find the AWS Service called `Lambda`
+2. Click on `Create a Lambda function`
+3. Select the `Blank Function` 
+4. Click `Next`
+5. Configure your Lambda:
+    * Name: `The name of your tank (team-name)`
+    * Description: `Your teams description`
+    * Runtime: `Node.js 4.3`
+    * Code entry type: `Upload a .ZIP file`
+    * Upload the zip-file we created in section 4. Create deployment package
+    * _No environment variables_
+    * Handler: `api.proxyRouter`
+    * Role: Should be set to `Choose an existing role`
+    * Existing role: `cloud-ws`
+    
+    
+
+## 7. Create the API Gateway
 todo
 
-## 6. Create the API Gateway
-todo
-
-## 7. Battle away
+## 8. Battle away
 todo
