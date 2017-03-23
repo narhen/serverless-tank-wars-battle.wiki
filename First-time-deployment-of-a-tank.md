@@ -79,7 +79,32 @@ Example:
         * **Lambda Function**: `Name of the lambda function you created in section 6.5`
         * Click `Save`
         * Click `OK` when asked about giving API Gateway access to your Lambda function
-        
+4. Setup the `/command`-endpoint
+    * Select the `/`-endpoint in the list of endpoints
+    * Select `Actions` -> `Create Resource`:
+        * **Configure as proxy resource**: `Unchecked`
+        * **Resource Name**: `command`
+        * **Resource Path**: `/command`
+        * **Enable API Gateway CORS**: `Checked`
+        * Click `Create Resource`
+    * Select the `/command`-endpoint in the list of endpoints
+    * Select `Actions` -> `Create Method`
+        * Select `POST`
+        * Click on the "check"-sign
+        * **Integration type**: `Lambda Function`
+        * **Use Lambda Proxy integration**: `Checked`
+        * **Lambda Region**: `eu-central-1`
+        * **Lambda Function**: `Name of the lambda function you created in section 6.5`
+        * Click `Save`
+        * Click `OK` when asked about giving API Gateway access to your Lambda function
+5. Deploy your API
+    * Select `Actions` -> `Deploy API`
+        * **Deployment stage**: `[New Stage]`
+        * **Stage name**: `dev`
+        * **Stage description**: `A meaningful description for the deployment stage`
+        * **Deployment description**: `A meaningful description for the deployment`
+        * Click `Deploy`
+        * Save the url displayed on top (This url can also be found on the `Dashboard` of your function)
         
 
 ## 8. Battle away
