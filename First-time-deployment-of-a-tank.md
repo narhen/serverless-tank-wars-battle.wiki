@@ -50,6 +50,9 @@ Example:
     * **Handler**: `api.proxyRouter`
     * **Role**: Should be set to `Choose an existing role`
     * **Existing role**: `cloud-ws`
+6. Click `Next`
+7. Click `Create function`
+8. We're done!
     
     
 
