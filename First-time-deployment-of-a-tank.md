@@ -1,14 +1,14 @@
-# Get the code
+## Get the code
 Clone the git-repo at <adresse her>
 
-# Build the code
+## Build the code
 todo
 
-# Create a lambda function
+## Create a lambda function
 todo
 
-# Create the API Gateway
+## Create the API Gateway
 todo
 
-# Battle away
+## Battle away
 todo
