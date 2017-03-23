@@ -57,7 +57,30 @@ Example:
     
 
 ## 7. Create the API Gateway
-todo
+1. Find the AWS Service called `API Gateway`
+2. Click on `Create API`
+    * Select `New API`
+    * **API name**: `<The name of your tank> API`
+    * **Description**: `A meaningful description`
+3. Setup the `/info`-endpoint
+    * Select `Actions` -> `Create Resource`:
+        * **Configure as proxy resource**: `Unchecked`
+        * **Resource Name**: `info`
+        * **Resource Path**: `/info`
+        * **Enable API Gateway CORS**: `Checked`
+        * Click `Create Resource`
+    * Select the `/info`-endpoint in the list of endpoints
+    * Select `Actions` -> `Create Method`
+        * Select `GET`
+        * Click on the "check"-sign
+        * **Integration type**: `Lambda Function`
+        * **Use Lambda Proxy integration**: `Checked`
+        * **Lambda Region**: `eu-central-1`
+        * **Lambda Function**: `Name of the lambda function you created in section 6.5`
+        * Click `Save`
+        * Click `OK` when asked about giving API Gateway access to your Lambda function
+        
+        
 
 ## 8. Battle away
 todo
