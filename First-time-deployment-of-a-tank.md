@@ -108,4 +108,7 @@ Example:
         
 
 ## 8. Battle away
-todo
+* Go to https://tankwars.serverless.camp
+* `Run a match`
+* Paste your url into one of the tank
+* Select `New match`
