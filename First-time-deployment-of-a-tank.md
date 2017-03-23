@@ -41,15 +41,15 @@ Example:
 3. Select the `Blank Function` 
 4. Click `Next`
 5. Configure your Lambda:
-    * Name: `The name of your tank (team-name)`
-    * Description: `Your teams description`
-    * Runtime: `Node.js 4.3`
-    * Code entry type: `Upload a .ZIP file`
+    * **Name**: `The name of your tank (team-name)`
+    * **Description**: `Your teams description`
+    * **Runtime**: `Node.js 4.3`
+    * **Code entry type**: `Upload a .ZIP file`
     * Upload the zip-file we created in section 4. Create deployment package
     * _No environment variables_
-    * Handler: `api.proxyRouter`
-    * Role: Should be set to `Choose an existing role`
-    * Existing role: `cloud-ws`
+    * **Handler**: `api.proxyRouter`
+    * **Role**: Should be set to `Choose an existing role`
+    * **Existing role**: `cloud-ws`
     
     
 
