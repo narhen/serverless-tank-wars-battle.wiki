@@ -1,4 +1,4 @@
-# TL;DR
+## TL;DR
 ```    
     runBashCommand("npm run start")
     while (!battleWon()) {
