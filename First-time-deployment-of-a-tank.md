@@ -13,7 +13,7 @@
 * Change `description` in package.json to a description of your team
 
 ## 3. Build the code
-Run `npm install`
+In the directory `serverless-tank-wars-battle/my-tank` run `npm install`
 
 ## 4. Create deployment package
 This is as easy as creating a zip-file of the folder containing the following files:
