@@ -1,4 +1,6 @@
 ## 1. Prerequisites
+* Learn how to use a computer
+* Install your favourite text-editor
 * Install NPM
     * Windows: http://blog.teamtreehouse.com/install-node-js-npm-windows
     * Linux: https://nodejs.org/en/download/package-manager/
