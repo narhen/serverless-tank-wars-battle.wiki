@@ -1,1 +1,4 @@
-Welcome to the tankwars-example-tanks wiki!
+Welcome to the Servless Tank Wars Workshop!
+
+## Agenda
+*  
