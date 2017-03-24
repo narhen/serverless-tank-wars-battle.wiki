@@ -39,6 +39,7 @@ Example:
 ## 5. Log in to the AWS Console
 * Log in to the AWS Console at `https://<account-id>.signin.aws.amazon.com/console`
 * The account-id and credentials will be handed to you at the workshop.
+* In the top right corner, select region `EU (Frankfurt)`. This is the same as `eu-central-1`
 
 ## 6. Create a lambda function
 1. Find the AWS Service called `Lambda`
