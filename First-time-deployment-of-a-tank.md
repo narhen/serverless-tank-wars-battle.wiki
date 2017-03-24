@@ -6,7 +6,7 @@
 * Install GIT
 
 ## 2. Get the code
-`git clone git@github.com:narhen/serverless-tank-wars-battle.git`
+`git clone https://github.com/narhen/serverless-tank-wars-battle.git`
 
 ## 3. Make it _your_ tank
 * Change `name` in package.json to your team-name
