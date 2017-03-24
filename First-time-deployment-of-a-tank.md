@@ -13,6 +13,8 @@
 ## 3. Make it _your_ tank
 * Change `name` in package.json to your team-name
 * Change `description` in package.json to a description of your team
+* Change `name` in api.js to the name of your tank
+* Change `owner` in api.js your team name
 
 ## 3. Build the code
 In the directory `serverless-tank-wars-battle/my-tank` run `npm install`
