@@ -9,6 +9,7 @@
 
 ## Install first-time
 `npm run start`
+
 This will create the Lambda function and the API Gateway endpoints.
 The output of this shows you the url to where you can access your tank.
 Additionally, some information about your tank is created in the file `claudia.json`
