@@ -24,6 +24,7 @@ This is as easy as creating a zip-file of the folder containing the following fi
 * api.js
 * node_modules/
 * package.json
+* tank.js
 
 Example: 
 ```
