@@ -28,10 +28,10 @@ This is as easy as creating a zip-file of the folder containing the following fi
 Example: 
 ```
     >> ls
-    api.js              node_modules          package.json
+    api.js              node_modules          package.json          api.js
     >> zip -r my-tank.zip .
     >> ls
-    api.js              my-tank.zip           node_modules          package.json
+    api.js              my-tank.zip           node_modules          package.json          api.js
     >>
 ```    
 
