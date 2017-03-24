@@ -118,3 +118,6 @@ Example:
 * `Run a match`
 * Paste your url into one of the tank
 * Select `New match`
+
+## 9. Delete your tank
+* Log in to the AWS Console
