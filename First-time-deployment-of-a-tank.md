@@ -123,4 +123,11 @@ Example:
 * Select `New match`
 
 ## 9. Delete your tank
-* Log in to the AWS Console
+* Log in to the AWS Console and find the `API Gateway service`
+* Select your API
+* Click `Actions` -> `Delete API`
+* For verification enter the name of your api and click `Delete API`
+* Find the service `Lambda`
+* Select your lambda function
+* Click `Actions` -> `Delete Function`
+* Click `Delete`
