@@ -40,7 +40,7 @@ Example:
 ```    
 
 ## 5. Log in to the AWS Console
-* Log in to the AWS Console at `https://<account-id>.signin.aws.amazon.com/console`
+* Log in to the AWS Console at `https://991652333082.signin.aws.amazon.com/console`
 * The account-id and credentials will be handed to you at the workshop.
 * In the top right corner, select region `EU (Frankfurt)`. This is the same as `eu-central-1`
 
