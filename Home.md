@@ -7,5 +7,5 @@ Welcome to the Servless Tank Wars Workshop!
 * Introduction to API Gateway
 * [Manual setup of API Gateway](https://github.com/narhen/serverless-tank-wars-battle/wiki/02.-First-time-deployment-of-a-tank)
 * Introduction to Tank Wars API
-* [Tank Wars Coding](https://github.com/narhen/serverless-tank-wars-battle/wiki/Deployment-of-Tank-with-Claudia)
+* [Tank Wars Coding](https://github.com/narhen/serverless-tank-wars-battle/wiki/03.-Deployment-of-Tank-with-Claudia)
 * Battle Royale!
